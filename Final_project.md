@@ -9,12 +9,25 @@
 * เปรียบเทียบความคุ้มค่า
 * เพิ่มข้อมูลสินค้า (ชื่อสินค้า, คำอธิบาย, ราคา, ปริมาณ, รูปภาพ)
 * เก็บข้อมูลสินค้าไว้สำหรับการเปรียบเทียบครั้งต่อๆไป
+* ลบข้อมูลที่เคยเพิ่มเอาไว้
 * แชร์ผลการเปรียบเทียบที่ได้ ให้กับเพื่อน
 
-### UserInterface
-* หน้าแรก : ออกแบบโดยเลือกเฉพาะ
+### User Interface
+มีหน้าหลักสองหน้าคือ 
+* หน้าแสดงการเปรียบเทียบ และแสดงรายการ(สินค้า)ที่เพิ่มไว้
+* หน้าเพิ่มรายการ(สินค้า)
 
-[![home12faf9.md.png](http://8img.xyz/images/2017/12/01/home12faf9.md.png)](http://8img.xyz/image/YV0Vx)
 
+[![home1d244e.png](http://8img.xyz/images/2017/12/01/home1d244e.png)](http://8img.xyz/image/YVMCn)
+[![add-item37dd4.png](http://8img.xyz/images/2017/12/01/add-item37dd4.png)](http://8img.xyz/image/YVS78)
+
+[![app-with-icon4265b.th.png](http://8img.xyz/images/2017/12/01/app-with-icon4265b.th.png)](http://8img.xyz/image/YVu8B) 
 [![home12faf9.th.png](http://8img.xyz/images/2017/12/01/home12faf9.th.png)](http://8img.xyz/image/YV0Vx) 
 [![home2de2fd.th.png](http://8img.xyz/images/2017/12/01/home2de2fd.th.png)](http://8img.xyz/image/YVhID)
+[![add-itemb1357.th.png](http://8img.xyz/images/2017/12/01/add-itemb1357.th.png)](http://8img.xyz/image/YVlgu) 
+[![added1ec5e2.th.png](http://8img.xyz/images/2017/12/01/added1ec5e2.th.png)](http://8img.xyz/image/YVOCb) 
+[![added2-noimage98b33.th.png](http://8img.xyz/images/2017/12/01/added2-noimage98b33.th.png)](http://8img.xyz/image/YVrz7) 
+[![compare1195d3.th.png](http://8img.xyz/images/2017/12/01/compare1195d3.th.png)](http://8img.xyz/image/YVU7d) 
+[![compare21239d.th.png](http://8img.xyz/images/2017/12/01/compare21239d.th.png)](http://8img.xyz/image/YV7lz) 
+[![added36c782.th.png](http://8img.xyz/images/2017/12/01/added36c782.th.png)](http://8img.xyz/image/YVFA9) 
+[![deletec9b78.th.png](http://8img.xyz/images/2017/12/01/deletec9b78.th.png)](http://8img.xyz/image/YVEqU) 
