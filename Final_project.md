@@ -10,3 +10,11 @@
 * เพิ่มข้อมูลสินค้า (ชื่อสินค้า, คำอธิบาย, ราคา, ปริมาณ, รูปภาพ)
 * เก็บข้อมูลสินค้าไว้สำหรับการเปรียบเทียบครั้งต่อๆไป
 * แชร์ผลการเปรียบเทียบที่ได้ ให้กับเพื่อน
+
+### UserInterface
+* หน้าแรก : ออกแบบโดยเลือกเฉพาะ
+
+[![home12faf9.md.png](http://8img.xyz/images/2017/12/01/home12faf9.md.png)](http://8img.xyz/image/YV0Vx)
+
+[![home12faf9.th.png](http://8img.xyz/images/2017/12/01/home12faf9.th.png)](http://8img.xyz/image/YV0Vx) 
+[![home2de2fd.th.png](http://8img.xyz/images/2017/12/01/home2de2fd.th.png)](http://8img.xyz/image/YVhID)
