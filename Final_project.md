@@ -38,5 +38,6 @@
 [![deletec9b78.th.png](http://8img.xyz/images/2017/12/01/deletec9b78.th.png)](http://8img.xyz/image/YVEqU) 
 
 ### Clips
-[User Review](https://youtu.be/NYh1EI-hWA8)
-[Monkey Test](https://youtu.be/WPosqgY3Cjg)
+* [Features Review](https://youtu.be/WpVXIcrwdbc)
+* [User Review](https://youtu.be/NYh1EI-hWA8)
+* [Monkey Test](https://youtu.be/WPosqgY3Cjg)
