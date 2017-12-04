@@ -36,3 +36,7 @@
 [![compare21239d.th.png](http://8img.xyz/images/2017/12/01/compare21239d.th.png)](http://8img.xyz/image/YV7lz) 
 [![added36c782.th.png](http://8img.xyz/images/2017/12/01/added36c782.th.png)](http://8img.xyz/image/YVFA9) 
 [![deletec9b78.th.png](http://8img.xyz/images/2017/12/01/deletec9b78.th.png)](http://8img.xyz/image/YVEqU) 
+
+### Clips
+[User Review](https://youtu.be/NYh1EI-hWA8)
+[Monkey Test](https://youtu.be/WPosqgY3Cjg)
