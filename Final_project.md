@@ -41,3 +41,6 @@
 * [Features Review](https://youtu.be/WpVXIcrwdbc)
 * [User Review](https://youtu.be/NYh1EI-hWA8)
 * [Monkey Test](https://youtu.be/WPosqgY3Cjg)
+
+### Play store
+https://play.google.com/store/apps/details?id=com.kmitl58070042.dnyopr.comparizon
