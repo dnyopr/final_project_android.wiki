@@ -43,4 +43,4 @@
 * [Monkey Test](https://youtu.be/WPosqgY3Cjg)
 
 ### Play store
-https://play.google.com/store/apps/details?id=com.kmitl58070042.dnyopr.comparizon
+[Download link](https://play.google.com/store/apps/details?id=com.kmitl58070042.dnyopr.comparizon)
